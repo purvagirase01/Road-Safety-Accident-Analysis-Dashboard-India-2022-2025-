@@ -54,3 +54,17 @@ Secured 4th Rank in the Road Safety & Accident Analysis Power BI project/present
 Conclusion
 
 This project combines secondary accident data analysis and primary survey research to explore road safety patterns and public awareness through interactive visualizations.
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](Screenshots/Screenshot%202026-12-08%20194916.png)
+
+### Risk Analysis
+![Risk Analysis](Screenshots/Screenshot%202026-12-08%20194942.png)
+
+### State Deep Analysis
+![State Deep Analysis](Screenshots/Screenshot%202026-12-08%20195014.png)
+
+### Public Survey Analysis
+![Public Survey Analysis](Screenshots/Screenshot%202026-12-08%20195035.png)
